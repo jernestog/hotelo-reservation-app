@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body{
+  background-color: rgb(228, 228, 249);
+  color : black;
+}
+
+.border-gradient{
+  border: 1px solid;
+  border-image: linear-gradient(to right, #0067ac, #00d7f8) 1;
+}
+.carousel {
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.carousel-item {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+}
+
