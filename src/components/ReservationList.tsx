@@ -9,7 +9,8 @@ export const ReservationList = () => {
   return (
     <>
     {
-      reservations.length == 0 ? <>There is not reservations. Please Check our hotels</>
+      reservations.length == 0 ? 
+      <div className='flex w-full justify-center p-4'>There is not reservations. Please Check our hotels</div>
       :
       <div className='flex flex-wrap w-full justify-self-center justify-center' >
       {

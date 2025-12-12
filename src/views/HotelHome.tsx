@@ -28,7 +28,7 @@ export const HotelHome = () => {
         text="Need more than a hotel? We also help you find flights, airport transfers, and local experiences to make your trip truly unforgettable." />
         <ListItem logo={checkLogo} title="Start Your Journey Today"
         text="Find your next hotel now and travel the world with confidence. Your adventure starts here. " />
-        <p className="mt-4">
+        <p className="m-4">
           We believe booking your stay should be fast, secure, and stress-free. That’s why we offer instant confirmations, transparent pricing, and no hidden fees. You can compare deals, filter results by location or amenities, and reserve your ideal stay in just a few clicks.
           Wherever your journey takes you, we’re here to make every trip unforgettable. Start exploring popular destinations, discover exclusive offers, and find inspiration for your next adventure.  
         </p>    

@@ -18,7 +18,7 @@ export const Footer = () => {
       <div className="bg-indigo-800">
       <div className="flex flex-col items-center pt-4
                       sm:flex-row sm:justify-around lg:justify-between  sm:items-center">
-        <ul className="flex flex-col lg:w-2/4 lg:flex-row lg:justify-around ">
+        <ul className="flex flex-col lg:w-2/4 lg:flex-row lg:justify-around text-white">
           <li><span className="font-semibold cursor-pointer">Privacy Policy</span></li>
           <li><span className="font-semibold">Terms of serives</span></li>
           <li><span className="font-semibold">License Agreement</span></li>
