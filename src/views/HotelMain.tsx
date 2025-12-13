@@ -4,7 +4,7 @@ import { HotelList } from "../components/HotelList"
 import { HotelItem } from "./HotelItem"
 import { HotelHome } from "./HotelHome"
 import { About } from "./About"
-import { ReservationList } from "../components/ReservationList"
+import { Reservations } from "../views/Reservations"
 import { Footer } from "../components/Footer"
 
    const ScrollTop = ()  => {
@@ -50,7 +50,7 @@ export const HotelMain = () => {
                   <Route path="/reservations/:id" element={ <HotelItem/>}/>
                   <Route path="/hotels" element={ < HotelList />}/>
                   <Route path="/about" element={ <About/>}/>
-                  <Route path="/reservations" element={ <ReservationList/>}/>
+                  <Route path="/reservations" element={ <Reservations/>}/>
                   <Route path="/" element={<HotelHome/>} />
             </Routes>
         </Router>
